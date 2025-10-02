@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idade</title>
+</head>
+<body>
+    <script>
+        let idade = parseInt(prompt("Digite sua idade:"));
+
+        if (idade < 0) {
+            alert("Idade inválida.");
+        } else if (idade <= 12) {
+            alert("Criança");
+        } else if (idade <= 19) {
+            alert("Adolescente");
+        } else if (idade <= 59) {
+            alert("Adulto");
+        } else {
+            alert("Idoso");
+        }
+    </script>
+</body>
+</html>
